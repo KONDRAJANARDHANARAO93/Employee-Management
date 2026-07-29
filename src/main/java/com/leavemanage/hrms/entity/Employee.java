@@ -19,7 +19,7 @@ public class Employee {
     private Long id;
 
     @NotNull
-    @Column(nullable = false,unique = true)
+    @Column(nullable = false,unique = true,name="employee_code")
     private String employeeCode;
 
     @Column(nullable = false)

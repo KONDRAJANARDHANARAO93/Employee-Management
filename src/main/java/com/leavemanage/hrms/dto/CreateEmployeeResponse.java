@@ -4,6 +4,7 @@ import lombok.Data;
 
 @Data
 public class CreateEmployeeResponse {
+private Long employeeId;
 
     private String employeeCode;
 
